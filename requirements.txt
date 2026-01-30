@@ -1,0 +1,10 @@
+streamlit
+requests
+beautifulsoup4
+readability-lxml
+langchain
+langchain-community
+sentence-transformers
+faiss-cpu
+transformers
+torch
